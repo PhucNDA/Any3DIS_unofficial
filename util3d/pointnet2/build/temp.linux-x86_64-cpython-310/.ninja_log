@@ -1,0 +1,19 @@
+# ninja log v5
+7	21168	1724349562000000000	/root/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/ball_query.o	ada9474712881c0f
+8	21370	1724349562000000000	/root/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/sampling.o	a204a39e7b318522
+8	21542	1724349562000000000	/root/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/interpolate.o	a51060d27df9a7b0
+7	21628	1724349562000000000	/root/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/bindings.o	1abad55cded82aac
+7	23100	1724349564000000000	/root/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/group_points.o	1b520a0c995f8636
+8	67235	1724349608000000000	/root/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/interpolate_gpu.o	f12b3f98bbf84e05
+8	69004	1724349610000000000	/root/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/group_points_gpu.o	4b110d1346809002
+7	69026	1724349610000000000	/root/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/ball_query_gpu.o	aa6366b1a6c59c4a
+8	77711	1724349619000000000	/root/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/sampling_gpu.o	59a2a534d875aadc
+19	29073	1724992099000000000	/root/phucnda/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/group_points.o	b8ffd8c71ce608c4
+20	29238	1724992099000000000	/root/phucnda/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/sampling.o	b2092b872c667984
+18	29423	1724992099000000000	/root/phucnda/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/ball_query.o	78bce6f2e780cb1d
+19	29777	1724992100000000000	/root/phucnda/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/interpolate.o	509b56732f43411b
+18	29898	1724992100000000000	/root/phucnda/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/bindings.o	15dfb208eccb0460
+18	62869	1724992133000000000	/root/phucnda/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/ball_query_gpu.o	85412bbc4022a9dd
+19	74439	1724992144000000000	/root/phucnda/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/interpolate_gpu.o	48f0f01d10da540e
+19	74452	1724992144000000000	/root/phucnda/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/group_points_gpu.o	cf6a35f8c43e2c6f
+21	85356	1724992155000000000	/root/phucnda/FreeVocab-3DIS/util3d/pointnet2/build/temp.linux-x86_64-cpython-310/_ext_src/src/sampling_gpu.o	85f39948f46df52f

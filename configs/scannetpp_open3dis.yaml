@@ -1,0 +1,42 @@
+foundation_model:
+  # Segment Anything Model - 2
+  sam2_checkpoint: './data/checkpoints/sam2_hiera_large.pt'
+  clip_checkpoint: './data/checkpoints/ViT-L-14-336px.pt'
+
+
+### Current supported segmenter2ds
+# ['SAM-2': Segment-Anything-Model v2 || 
+# 'Open3DIS_SAM-2': Open3DIS with Automatic SAM v2 
+# 'SAM-2-Point': Segment-Anything-Model v2 on point granularity point prompt SAM]
+###
+segmenter2d:
+  model: 'Open3DIS_SAM-2' # select 2D segmenter
+  clip_model: 'ViT-L/14@336px' # select 2D foundation
+proposal3d:
+  sppweight: 0.5
+data:
+  dataset_name: 'scannetpp'
+  split_path: './loader3d/scannetpp_val.txt'
+  datapath: './data/Scannetpp/Scannetpp_2D_5interval/val' # RGB-D + pose path
+  gt_pth: './data/Scannetpp/Scannetpp_3D/val/groundtruth' # gt path
+  original_ply: './data/Scannetpp/Scannetpp_3D/val/original_ply_files' # raw pcl
+  spp_path: './data/Scannetpp/Scannetpp_3D/val/superpoints' # spp path
+  cls_agnostic_3d_proposals_path: './data/Scannetpp/Scannetpp_3D/val/isbnet_clsagnostic_scannetpp' # cls agnostic 3D proposals
+  dc_features_path: './data/Scannetpp/Scannetpp_3D/val/dc_feat_scannetpp' # spp feature path
+
+  img_dim: [1920, 1440] # coord alignment
+  rgb_img_dim: [1920, 1440]
+  cut_num_pixel_boundary: 10
+  img_interval: 2
+  num_classes: 1554 # 1554 instance classes, 1659 semantic classes
+
+exp:
+  exp_name: "version_open3dis"
+  mask2d_output: 'mask_sam' # For open3dis_reproduce
+  clustering_3d_output: 'mask2d_lifted' # 2Dlift path
+  clip_feature: 'clip_feature' #  CLIP feature
+  openvocab_output: 'openvocab_results'  # benchmarking openvocab results
+  save_dir: '../freevocab_exp_scannetpp'
+  llm_feature: 'llm_feature' # SPP Wise CLIP feature
+  freevocab_output: 'freevocab_results'  # benchmarking openvocab results
+fp16: True
